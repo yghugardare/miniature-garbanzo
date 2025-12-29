@@ -1,8 +1,11 @@
+import WorkFormManager from "./task1/WorkFormManager"
+
+
 
 
 function App() {
   return (
-    <div>App</div>
+    <WorkFormManager />
   )
 }
 
