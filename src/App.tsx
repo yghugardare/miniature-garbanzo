@@ -1,11 +1,11 @@
-import WorkFormManager from "./task1/WorkFormManager"
-
+import PostsLayout from "./task2/PostsLayout";
 
 
 
 function App() {
   return (
-    <WorkFormManager />
+    // <WorkFormManager />
+    <PostsLayout />
   )
 }
 
